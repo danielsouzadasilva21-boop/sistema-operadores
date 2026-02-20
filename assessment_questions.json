@@ -1,0 +1,124 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "module": "BPF",
+      "question": "De acordo com a Resolução RDC 658/2022, qual é o objetivo principal das Boas Práticas de Fabricação (BPF) na indústria farmacêutica?",
+      "alternatives": {
+        "A": "Aumentar a velocidade de produção e reduzir custos operacionais",
+        "B": "Garantir a qualidade, segurança e eficácia dos medicamentos produzidos",
+        "C": "Facilitar a exportação de medicamentos para países estrangeiros",
+        "D": "Simplificar os procedimentos de documentação e registros"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "id": 2,
+      "module": "Higiene e Conduta",
+      "question": "Qual é o tempo mínimo recomendado para lavagem adequada das mãos com sabonete antisséptico em áreas de produção farmacêutica?",
+      "alternatives": {
+        "A": "5 segundos",
+        "B": "10 segundos",
+        "C": "20 segundos",
+        "D": "30 segundos"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 3,
+      "module": "Operações",
+      "question": "Durante a operação de pesagem de matérias-primas, qual procedimento é essencial para garantir a precisão?",
+      "alternatives": {
+        "A": "Usar qualquer balança disponível no laboratório",
+        "B": "Verificar se a balança está zerada antes de cada pesagem e usar recipientes apropriados e limpos",
+        "C": "Pesar rapidamente para evitar perda de tempo",
+        "D": "Registrar o peso no final do dia após concluir todas as pesagens"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "id": 4,
+      "module": "Documentação",
+      "question": "Qual é o princípio fundamental da documentação em operações farmacêuticas?",
+      "alternatives": {
+        "A": "Documentar apenas os erros ocorridos durante a produção",
+        "B": "Documentar apenas as operações que resultaram em produto fora de especificação",
+        "C": "O que não está registrado não foi feito",
+        "D": "Documentar apenas no final do mês para economizar tempo"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 5,
+      "module": "Segurança e Qualidade",
+      "question": "O que é contaminação cruzada e por que deve ser prevenida em operações farmacêuticas?",
+      "alternatives": {
+        "A": "É quando um operador trabalha em dois turnos diferentes; deve ser prevenida para evitar fadiga",
+        "B": "É quando um produto contamina outro ou uma substância indesejável entra em contato com o produto; deve ser prevenida para garantir segurança e eficácia",
+        "C": "É quando o equipamento é limpo mais de uma vez; deve ser prevenida para economizar água",
+        "D": "É quando dois operadores trabalham juntos; deve ser prevenida para manter sigilo"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "id": 6,
+      "module": "BPF",
+      "question": "Qual é uma das medidas mais importantes que as Boas Práticas de Fabricação estabelecem para garantir a qualidade dos medicamentos?",
+      "alternatives": {
+        "A": "Reduzir o número de testes de qualidade para economizar recursos",
+        "B": "Manter registros precisos de todos os processos de fabricação e implementar sistemas de rastreabilidade",
+        "C": "Permitir que operadores trabalhem sem treinamento prévio",
+        "D": "Usar matérias-primas de menor custo, independentemente da qualidade"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "id": 7,
+      "module": "Higiene e Conduta",
+      "question": "Qual item é proibido em áreas de produção farmacêutica classificadas como limpas?",
+      "alternatives": {
+        "A": "Usar máscara facial",
+        "B": "Usar touca descartável",
+        "C": "Comer, beber ou fumar em áreas de produção",
+        "D": "Usar veste descartável"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 8,
+      "module": "Operações",
+      "question": "Na operação de compressão de comprimidos, qual é a responsabilidade do operador durante o processo?",
+      "alternatives": {
+        "A": "Deixar a máquina funcionando sozinha sem monitoramento",
+        "B": "Verificar se a máquina está calibrada, ajustar parâmetros conforme especificado e monitorar continuamente a qualidade",
+        "C": "Comprimir o máximo possível de comprimidos para aumentar a produção",
+        "D": "Realizar a compressão sem registrar dados de produção"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "id": 9,
+      "module": "Documentação",
+      "question": "Quando um operador precisa fazer uma alteração em um registro de produção já preenchido, qual é o procedimento correto?",
+      "alternatives": {
+        "A": "Apagar o valor anterior e escrever o novo valor",
+        "B": "Usar corretivo (branco) para cobrir o valor anterior",
+        "C": "Fazer uma linha sobre o valor anterior, escrever o novo valor, e assinar com data",
+        "D": "Destruir o documento e preencher um novo"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "id": 10,
+      "module": "Segurança e Qualidade",
+      "question": "Qual é o procedimento correto quando um operador identifica um desvio durante a produção?",
+      "alternatives": {
+        "A": "Ignorar o desvio e continuar a produção normalmente",
+        "B": "Descartar o produto imediatamente sem informar ninguém",
+        "C": "Comunicar imediatamente ao supervisor, registrar completamente o desvio e cooperar com a investigação",
+        "D": "Tentar corrigir o desvio sozinho sem autorização"
+      },
+      "correctAnswer": "C"
+    }
+  ]
+}
